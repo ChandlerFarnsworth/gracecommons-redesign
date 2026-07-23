@@ -237,6 +237,62 @@ h2 { font-size: 1.6rem; border-bottom: 2px solid var(--green); padding-bottom: 4
   text-decoration: none;
 }
 
+/* ---------- Connect form (extra credit: accessible form + HTML5 validation) ---------- */
+.page-lede { font-size: 1.1rem; max-width: 640px; margin: 20px 0 0; }
+
+.connect-form { max-width: 560px; margin-top: 28px; }
+.connect-form fieldset {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 20px 22px 6px;
+  margin: 0;
+}
+.connect-form legend {
+  font-weight: 700;
+  font-size: 1.1rem;
+  padding: 0 8px;
+}
+.required-note { color: #4a5262; font-size: .9rem; margin-top: 0; }
+.req { color: var(--focus); font-weight: 700; font-size: .82rem; }
+.hint-inline { color: #4a5262; font-weight: 400; font-size: .85rem; }
+
+.field { margin-bottom: 18px; }
+.field label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font: inherit;
+  color: var(--navy);
+  background: #fff;
+}
+.field textarea { resize: vertical; }
+.hint {
+  margin: 6px 0 0;
+  font-size: .85rem;
+  color: #4a5262;
+}
+
+.btn-submit {
+  background: var(--green);
+  color: #fff;
+  border: none;
+  border-radius: 22px;
+  padding: 12px 26px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 20px;
+}
+.btn-submit:hover { background: var(--green-dk); }
+
 @media (max-width: 760px) {
   .primary-nav { display: none; width: 100%; }
   .primary-nav.open { display: block; }
