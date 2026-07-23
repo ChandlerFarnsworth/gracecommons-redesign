@@ -2,11 +2,11 @@
 
 ATLS-CSCI 3150 Final Project · Chandler Farnsworth & Jake Huebner
 
-A small, working draft of the Grace Commons redesign. Three static pages
-(`index.html`, `event.html`, `give.html`) plus one shared stylesheet
-(`style.css`). Everything is plain HTML/CSS with a few lines of JavaScript
-for the mobile menu — no build step, no frameworks. Open `index.html` in a
-browser to view.
+A small, working draft of the Grace Commons redesign. Four static pages
+(`index.html`, `event.html`, `give.html`, `contact.html`) plus one shared
+stylesheet (`style.css`). Everything is plain HTML/CSS with a few lines of
+JavaScript for the mobile menu — no build step, no frameworks. Open
+`index.html` in a browser to view.
 
 ## Corrected components (each fixes a finding from our Draft 2 audit)
 
@@ -41,8 +41,20 @@ Free option — GitHub Pages:
 4. The site publishes at `https://<username>.github.io/gracecommons-redesign/`.
    Put that URL in the report.
 
+## Added since the first draft (Jake)
+
+- **`contact.html`** — an accessible "Get in touch" form for extra credit (5 pts):
+  every field has a real `<label>`, required fields are marked in visible text
+  (not color/asterisk alone) inside a `<fieldset>`/`<legend>`, and Name/Email/
+  Reason/Message use native HTML5 validation (`required`, `type="email"`,
+  `minlength`) — confirmed the browser blocks submission and flags the first
+  empty required field.
+- **Wired links:** header "Connect" → `contact.html` on all four pages; the
+  "Kids" ministry tile on the home page → `event.html` (the one real subpage
+  we have). Everything else intentionally still points at `#` — building out
+  full subpages for About/Grow/Serve wasn't in scope for the audit findings.
+- Before/after **WAVE screenshots** — see `/wave-screenshots` referenced in the report; not committed to this repo since they're report evidence, not site content.
+
 ## Not yet built (next steps)
 
-- An accessible **registration/contact form** with HTML5 validation (extra credit, 5 pts).
-- Before/after **WAVE screenshots** of the posted pages.
-- Wiring the ministry/nav links to real destinations.
+- Full subpages for About / Grow / Serve, if we want the nav to be more than a demo.
